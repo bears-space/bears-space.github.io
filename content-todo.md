@@ -351,7 +351,7 @@ Files link to real Instagram URLs — verify these are the posts you want embedd
 - [ ] `title`: "Reach Out to Us"
 - [ ] `subtitle`: "Contact"
 - [ ] `description`: "Whether you have questions about joining BEARS..."
-- [ ] Email: "info@bears-space.de"
+- [ ] Email: "info [at] bears-space.de"
 - [ ] Address line 1: "c/o TU Berlin - Institut fuer Luft- und Raumfahrt"
 - [ ] Address line 2: "Marchstrasse 12-14"
 - [ ] Address line 3: "10587 Berlin"
