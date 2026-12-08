@@ -106,7 +106,7 @@ Each page title file has a `seoDescription` field (~150 characters).
 - [ ] `title`: "When and where to find us!"
 - [ ] `subtitle`: "You want a sneak peak?"
 - [ ] `description`: *(Lorem ipsum — needs real text)*
-- [ ] Item 1: "Room F11 in ILR"
+- [ ] Item 1: "Room EB222 in EB"
 - [ ] Item 2: "every Tuesday at 6 PM"
 
 ### Faces of BEARS Intro — `src/content/page-text/about-us/faces-of-bears.md`
